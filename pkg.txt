@@ -1,0 +1,1 @@
+pandas google-generativeai python-dotenv Pillow
